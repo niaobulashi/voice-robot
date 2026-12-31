@@ -5,3 +5,5 @@ __pycache__/
 *.wav
 *.pcm
 recordings/
+/.idea/*
+/.venv/*
