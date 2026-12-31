@@ -1,0 +1,9 @@
+name: voice-robot
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - websockets>=15
+      - sounddevice>=0.4.6

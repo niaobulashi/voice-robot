@@ -1,0 +1,11 @@
+{
+  "install-service": {
+    "title": "家电安装服务（demo）",
+    "desc": "固定开场白 + 安装流程：产品类型 → 型号 → 电话 → 地址 → 核对 → 结束语",
+    "voice": "zhixia",
+    "prompt_file": "prompts/install-service.md",
+    "greeting": "请问你选择您需要的是安装还是维修？",
+    "end_phrases": ["感谢您的来电", "转接人工客服"],
+    "tools": false
+  }
+}
